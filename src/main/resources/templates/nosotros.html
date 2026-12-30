@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{fragments/layout :: layout(~{::title}, ~{::head-extra}, ~{::main}, 'es')}">
+<head>
+    <title>Quiénes Somos - Geo Petro Litix AI</title>
+    <th:block th:fragment="head-extra"></th:block>
+</head>
+<body>
+<main>
+    <!-- Hero Section -->
+    <section class="bg-light py-5 text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold text-navy mb-3">Sobre nosotros</h1>
+            <p class="lead mx-auto" style="max-width: 800px;">
+                Un equipo que combina conocimiento del dominio, física e inteligencia de datos
+                para construir soluciones reales en la industria energética.
+            </p>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+
+                <!-- Pablo Guillén - CTO (Izquierda) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 0.95; --pos-y: 10%; --origin-y: 30%;">
+                            <img th:src="@{/images/pablo_guillen.webp}"
+                                 class="team-photo"
+                                 alt="Dr. Pablo Guillén"/>
+                        </div>
+
+                        <div class="card-body">
+                            <h4 class="card-title mb-1">Dr. Pablo Guillén</h4>
+                            <p class="text-muted mb-2">CTO - Líder Tecnológico</p>
+                            <p class="card-text small">
+                                Científico computacional con más de 110 publicaciones arbitradas.
+                                Su experiencia abarca matemáticas aplicadas, simulación, deep
+                                learning y computación de alto rendimiento. Ha traducido
+                                investigación de vanguardia en IA a impacto real,
+                                desde diagnósticos médicos hasta la optimización de producción de petróleo y gas.
+                                Apasionado por la mentoría, lidera el desarrollo técnico en Geo Petro Litix AI.
+                            </p>
+                            <a th:href="'https://www.linkedin.com/in/pablo-guill%C3%A9n-2947a2ab'"
+                               class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener">
+                                Ver perfil en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Rafael Díaz - CEO (Centro) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 1.24; --pos-y: 5%; --origin-y: 0%;">
+                            <img th:src="@{/images/rafael_diaz.webp}"
+                                 class="team-photo"
+                                 alt="Rafael Díaz"/>
+                        </div>
+
+                        <div class="card-body">
+                            <h4 class="card-title mb-1">Ing. Rafael Díaz</h4>
+                            <p class="text-muted mb-2">CEO - Líder Ejecutivo</p>
+                            <p class="card-text small">
+                                Ingeniero de Petróleos con más de 30 años de experiencia y certificado PMP.
+                                Su carrera abarca desde la ingeniería de control de proyectos en BP (Cusiana-Cupiagua)
+                                hasta la ingeniería de yacimientos y perforación (HTHP).
+                                Desarrollador JAVA y auditor ISO, desde 2019 se enfoca en IA,
+                                visión por computador y desarrollo de software.
+                                Lidera la visión de soberanía tecnológica de la compañía.
+                            </p>
+                            <a th:href="'https://www.linkedin.com/in/rafael-antonio-d%C3%ADaz-sarmiento-9b103751'"
+                               class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener">
+                                Ver perfil en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- William Contreras - Especialista Sr. (Derecha)
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+                        <img th:src="@{/images/william_contreras.webp}"
+                             class="card-img-top rounded-circle mx-auto mt-4"
+                             alt="MSc. William Contreras"
+                             style="width: 160px; height: 160px; object-fit: cover;"/>
+                        <div class="card-body">
+                            <h4 class="card-title mb-1">MSc. William Contreras</h4>
+                            <p class="text-muted mb-2">Especialista Sr. Perforación Digital</p>
+                            <p class="card-text small">
+                                Fundador de WillCo Drilling Consulting. Con más de 35 años de experiencia internacional
+                                (incluyendo Saudi Aramco), es experto en optimización de pozos y operaciones HPHT.
+                                Posee 7 patentes y más de 30 publicaciones, además de un MSc de la Universidad de Tulsa.
+                                Aplica analítica de datos e IA en la construcción de pozos para transformar la experiencia
+                                de campo en mejores decisiones operativas.</p>
+                            <a th:href="'https://lnkd.in/p/erap3iJC'"
+                               class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener">
+                                Ver perfil en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                -->
+                <!-- Reinel Tabares - Especialista Sr. automatización
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+                        <img th:src="@{/images/reinelTabares.webp}"
+                             class="card-img-top rounded-circle mx-auto mt-4"
+                             alt="Dr. Reinel Tabares"
+                             style="width: 160px; height: 160px; object-fit: cover;"/>
+                        <div class="card-body">
+                            <h4 class="card-title mb-1">Dr. Reinel Tabares</h4>
+                            <p class="text-muted mb-2">Especialista Sr. Automatización</p>
+                            <p class="card-text small">
+                                Especialista Senior en Instrumentación y Automatización Industrial,
+                                con PhD en Ingeniería Informática y Maestría en Automatización Industrial.
+                                Su experiencia combina instrumentación, adquisición y análisis de datos,
+                                aprendizaje automático, computación de alto desempeño e IA responsable.
+                                Ha liderado proyectos nacionales e internacionales, administrado clústeres HPC
+                                y asesorado procesos de transformación digital e IA en los sectores público
+                                y privado.
+                            </p>
+                            <a th:href="'https://www.linkedin.com/in/reinel-tabares-soto/'"
+                               class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener">
+                                Ver perfil en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                -->
+                <!-- Mario Alejandro Bravo-Ortiz - Especialista Sr. ML
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm border-0 text-center">
+                        <img th:src="@{/images/marioBravo.webp}"
+                             class="card-img-top rounded-circle mx-auto mt-4"
+                             alt="Dr. Mario Bravo"
+                             style="width: 160px; height: 160px; object-fit: cover;"/>
+                        <div class="card-body">
+                            <h4 class="card-title mb-1">Dr. Mario Bravo</h4>
+                            <p class="text-muted mb-2">Especialista Sr. Aprendizaje Automático</p>
+                            <p class="card-text small">
+                                Ingeniero Biomédico e Ingeniero Electrónico, con una Maestría en Ingeniería
+                                y un Doctorado en Ingeniería, con especialización en Machine Learning y Deep Learning.
+                                Tiene siete años de experiencia resolviendo problemas complejos mediante técnicas
+                                avanzadas de machine learning. Es experto en programación en Python y posee sólidas
+                                habilidades en minería, transformación y visualización de datos, así como en
+                                la comunicación de resultados.
+                            </p>
+                            <a th:href="'https://www.linkedin.com/in/mario-alejandro-bravo-ortiz-0b693b211/'"
+                               class="btn btn-outline-primary btn-sm mt-2" target="_blank" rel="noopener">
+                                Ver perfil en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión / Visión -->
+    <section class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h3 class="mb-3">Misión</h3>
+                    <p class="lead mb-0">
+                        Apoyamos a las empresas de oil and gas a tomar decisiones basadas en evidencia
+                        con ciencia de datos e IA interpretable, defendible y alineada con la física.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <h3 class="mb-3">Visión</h3>
+                    <p class="lead mb-0">
+                        Contribuir a la apropiación social del conocimiento en ciencia, tecnología e innovación como
+                       una vía hacia la soberanía tecnológica colombiana.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA de contacto -->
+    <section class="contact-highlight text-center py-5 bg-light">
+        <div class="container">
+            <p class="mb-2"><strong>¿Quieres conocer más sobre nuestro equipo?</strong></p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <a href="tel:+573132203002" class="btn btn-primary btn-lg mb-2">📞 Llamar ahora</a>
+                <a href="https://wa.me/573132203002?text=Hola%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20Geo%20Petro%20Litix%20AI."
+                   class="btn btn-whatsapp btn-lg mb-2" target="_blank" rel="noopener">💬 WhatsApp</a>
+                <a href="mailto:rafael.diaz@geopetrolitixai.pro?subject=Consulta%20sobre%20el%20equipo"
+                   class="btn btn-outline-navy btn-lg mb-2">✉️ Email</a>
+            </div>
+            <p class="text-muted mt-2 mb-0"><small>Rafael Antonio Díaz Sarmiento</small></p>
+        </div>
+    </section>
+</main>
+</body>
+</html>

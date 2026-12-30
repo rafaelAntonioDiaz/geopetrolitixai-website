@@ -1,0 +1,73 @@
+name: GuajiraPro
+domain: produccion
+domainEn: production
+domainLabelEs: "Producción"
+domainLabelEn: "Production"
+slugEs: guajirapro
+slugEn: guajirapro
+patent: null
+imageFolder: guajirapro
+heroImage: hero.webp
+gallery:
+  - fig01.webp
+  - fig02.webp
+  - fig04.webp
+  - fig05.webp
+  - Bypassedpay.webp
+  - crossHairCumOilHI.webp
+  - DailyRateGas.webp
+  - Norm_Cum_Oil.webp
+  - Press_Model.webp
+es:
+  tagline: "Monitoreo y optimización de producción con datos de campo impulsado con aprendizaje automático informado por física."
+  intro: "Nuestro banco de trabajo convierte datos mensuales de producción,
+  presión, registros y propiedades del yacimiento en oportunidades de campo clasificadas.
+  Una capa de aprendizaje automático informado por física va más allá de las correlaciones clásicas de declinación."
+  problem: "El monitoreo de producción suele ser reactivo. Los eventos de caída de producción se detectan cuando 
+  ya impactaron el acumulado, las correlaciones clásicas de declinación no capturan la física del yacimiento ni las restricciones de signo,
+  lo que limita la detección de oportunidades de optimización."
+  inputs:
+    - "Datos mensuales de producción, presiones, registros, marcadores, perforaciones y propiedades del yacimiento"
+    - "Archivos CSV, Excel, LAS y/o ASCII en formato OFM"
+  outputs:
+    - "Oportunidades de campo clasificadas (recompletación, cierre de agua, estimulación, infill)"
+    - "Ecuaciones explícitas de producción con bandas de incertidumbre"
+    - "Candidatos clasificados en un click partiendo de datos crudos"
+  benefits:
+    - "Menor producción diferida"
+    - "Vida útil extendida de pozos"
+    - "Decisiones trazables con ecuaciones explícitas"
+  evidence:
+    - "Demo sintética disponible bajo solicitud."
+  tech:
+    - "Aprendizaje automático informado por física"
+    - "Regresión simbólica y dispersa"
+    - "Física de declinación, volumetría, radio de drenaje y modelos de presión"
+    - "Restricciones de signo dentro del ML"
+    - "Explicabilidad por variable"
+en:
+  tagline: "Field data production monitoring and optimization powered by physics-informed ML."
+  intro: "Our workbench turns monthly production, pressure, log, and property data into ranked field opportunities.
+  A physics-informed machine learning layer goes beyond classical decline correlations."
+  problem: "Production monitoring is often reactive. Production drop events are detected after
+  they have already impacted cumulative output, and classical decline correlations fail to
+  capture reservoir physics or sign constraints, limiting the detection of optimization opportunities."
+  inputs:
+    - "Monthly production data, pressures, logs, markers, perforations, and reservoir properties"
+    - "CSV, Excel, LAS, and/or ASCII files in OFM format"
+  outputs:
+    - "Ranked field opportunities (recompletion, water shut-off, stimulation, infill)"
+    - "Explicit production equations with uncertainty bands"
+    - "One-click ranked candidates from raw data"
+  benefits:
+    - "Reduced deferred production"
+    - "Extended well life"
+    - "Traceable decisions with explicit equations"
+  evidence:
+    - "Synthetic demo available on request."
+  tech:
+    - "Physics-informed machine learning"
+    - "Symbolic and sparse regression"
+    - "Decline physics, volumetrics, drainage radius, and pressure models"
+    - "Sign constraints within ML"
+    - "Per-variable explainability"

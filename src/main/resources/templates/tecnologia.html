@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{fragments/layout :: layout(~{::title}, ~{::headExtra}, ~{::content}, 'es')}">
+<head>
+    <title>Tecnología — Geo Petro Litix AI</title>
+    <th:block th:fragment="headExtra"></th:block>
+</head>
+<body>
+<main th:fragment="content" class="container py-5">
+
+    <!-- Hero -->
+    <header class="mb-4">
+        <h1 class="display-5 fw-bold">Tecnología</h1>
+        <p class="lead mb-1">Tres capacidades. No seis siglas.</p>
+        <p class="text-muted">
+            Traducimos la profundidad técnica en decisiones de activo:
+            qué pozo intervenir, a qué modelo creerle, qué ecuación auditar.
+        </p>
+    </header>
+
+    <!-- Imagen hero -->
+    <figure class="mb-5 text-center">
+        <img th:src="@{/images/tech/hero.webp}"
+             alt="Visualización abstracta de tecnología aplicada al subsuelo: capas geológicas con overlay de datos"
+             class="img-fluid rounded shadow-sm"
+             loading="eager"/>
+    </figure>
+
+    <!-- Resumen "de un vistazo" -->
+    <div class="row g-3 mb-5 text-center">
+        <div class="col-md-4">
+            <div class="p-3 border rounded bg-light h-100">
+                <div class="fw-semibold">Física + Datos</div>
+                <small class="text-muted">Modelos que no producen salidas imposibles</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 border rounded bg-light h-100">
+                <div class="fw-semibold">Cómputo a escala</div>
+                <small class="text-muted">Actualizaciones en días, no meses</small>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 border rounded bg-light h-100">
+                <div class="fw-semibold">Decisiones explicables</div>
+                <small class="text-muted">Cada predicción con sus variables</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Modelos con restricciones físicas -->
+    <section class="mb-5">
+        <h2 class="h3 fw-semibold">1. Modelos con restricciones físicas</h2>
+        <p class="text-muted">
+            Aprendizaje automático que <em>no puede</em> producir salidas imposibles,
+            porque respeta las ecuaciones que gobiernan el yacimiento.
+            Generaliza con pocos datos y entrega resultados defendibles ante un comité técnico.
+        </p>
+
+        <figure class="mb-4 text-center">
+            <img th:src="@{/images/tech/fisres.webp}"
+                 alt="Comparación entre una predicción de machine learning sin restricciones físicas y una predicción restringida que respeta las leyes de flujo"
+                 class="img-fluid rounded shadow-sm"
+                 loading="lazy"/>
+            <figcaption class="text-muted small mt-2">
+                Predicción libre vs. predicción con restricciones físicas:
+                la física acota al modelo a valores admisibles del yacimiento.
+            </figcaption>
+        </figure>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">PIML — Physics-Informed Machine Learning</h3>
+                        <p class="card-text">
+                            Combina el ajuste estadístico con las leyes de flujo y conservación.
+                            El modelo aprende de los datos, pero la física actúa como árbitro:
+                            penaliza las salidas que violan la ecuación de difusión.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Predicciones de producción que un ingeniero de yacimientos puede usar
+                            para planificar intervenciones sin rehacer el modelo cada vez que cambia el dataset.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">PINN — Physics-Informed Neural Networks</h3>
+                        <p class="card-text">
+                            Una red que resuelve ecuaciones diferenciales parciales como parte de su función de pérdida,
+                            sin necesidad de una malla ni de un solver tradicional para interpolar entre puntos de control.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Un PINN puede estimar permeabilidad donde no hay núcleos,
+                            respetando la ecuación de flujo. Donde antes había un vacío de datos,
+                            ahora hay una estimación con incertidumbre declarada.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Sparse Regression</h3>
+                        <p class="card-text">
+                            Selecciona automáticamente las variables que realmente explican la señal
+                            y descarta las que solo aportan ruido. Menos variables, modelos más estables.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Deja de construir correlaciones espurias con 40 registros
+                            y empieza a trabajar con los 6 que de verdad mueven la aguja.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Symbolic Regression</h3>
+                        <p class="card-text">
+                            Busca expresiones algebraicas compactas que ajusten los datos, no cajas negras.
+                            La salida es una ecuación que se puede leer, discutir y auditar.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Descubre ecuaciones compactas que relacionan registros con HFU,
+                            auditables por un petrofísico. El conocimiento queda en la empresa,
+                            no en el proveedor del modelo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Escalabilidad computacional -->
+    <section class="mb-5">
+        <h2 class="h3 fw-semibold">2. Escalabilidad computacional</h2>
+        <p class="text-muted">
+            Un modelo bueno que tarda tres meses en actualizarse es un modelo malo.
+            La infraestructura HPC es lo que separa un prototipo de un activo operativo.
+        </p>
+
+        <figure class="mb-4 text-center">
+            <img th:src="@{/images/tech/hpc.webp}"
+                 alt="Infraestructura de cómputo de alto rendimiento: clúster de servidores con GPUs para entrenamiento de modelos a escala"
+                 class="img-fluid rounded shadow-sm"
+                 loading="lazy"/>
+            <figcaption class="text-muted small mt-2">
+                Cómputo de alto rendimiento: miles de realizaciones geológicas en paralelo
+                para actualizar modelos en días, no meses.
+            </figcaption>
+        </figure>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">HPC — High Performance Computing</h3>
+                        <p class="card-text">
+                            Clústeres con GPUs y paralelización masiva para entrenar, calibrar y validar
+                            modelos sobre miles de realizaciones geológicas.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Actualización de modelos en días, no meses.
+                            Cuando llega un nuevo pozo o un nuevo registro, la predicción se recalibra
+                            mientras el equipo sigue trabajando.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Simulación de yacimientos a escala</h3>
+                        <p class="card-text">
+                            Miles de escenarios en paralelo para cuantificar incertidumbre
+                            y priorizar decisiones bajo restricciones de capital.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Portafolios de intervención con P10/P50/P90 calculados en horas,
+                            no en el tiempo de un consultor.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Explicabilidad -->
+    <section class="mb-5">
+        <h2 class="h3 fw-semibold">3. Explicabilidad</h2>
+        <p class="text-muted">
+            Un modelo que no se puede explicar es un modelo que no se puede defender.
+            No es un extra: es la condición para que un geocientífico firme una recomendación.
+        </p>
+
+        <figure class="mb-4 text-center">
+            <img th:src="@{/images/tech/treeshap.webp}"
+                 alt="Gráfico de atribución TreeSHAP mostrando la contribución de cada variable a una predicción individual"
+                 class="img-fluid rounded shadow-sm"
+                 loading="lazy"/>
+            <figcaption class="text-muted small mt-2">
+                Atribución por predicción: cada variable aporta una cantidad medible
+                al resultado. No es importancia global del modelo, es la explicación
+                de <em>esta</em> decisión.
+            </figcaption>
+        </figure>
+
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="card h-100 shadow-sm border-primary">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">TreeSHAP — Atribución de importancia por predicción</h3>
+                        <p class="card-text">
+                            Cada predicción viene acompañada de las variables que la explican
+                            y de cuánto aporta cada una. No es una importancia global del modelo:
+                            es la atribución exacta para <em>ese</em> pozo, <em>ese</em> registro,
+                            <em>esa</em> decisión.
+                        </p>
+                        <p class="card-text mb-0"><strong>¿Qué significa para el activo?</strong>
+                            Resuelve la objeción de la caja negra.
+                            El geólogo ve por qué el modelo recomienda intervenir un pozo,
+                            y puede aceptar, discutir o rechazar la recomendación con criterio.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="contact-highlight text-center">
+        <p class="mb-2"><strong>¿Quiere ver estas capacidades aplicadas a su activo?</strong></p>
+        <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <a href="tel:+573132203002" class="btn btn-primary btn-lg mb-2">📞 Llamar ahora</a>
+            <a href="https://wa.me/573132203002?text=Hola%2C%20quiero%20hablar%20sobre%20el%20valor%20de%20los%20datos%20de%20mi%20activo."
+               class="btn btn-whatsapp btn-lg mb-2" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a href="mailto:rafael.diaz@geopetrolitixai.pro?subject=Consulta%20desde%20el%20sitio%20web"
+               class="btn btn-outline-navy btn-lg mb-2">✉️ Email</a>
+        </div>
+        <p class="text-muted mt-2 mb-0"><small>Rafael Antonio Díaz Sarmiento</small></p>
+    </section>
+</main>
+</body>
+</html>
