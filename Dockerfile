@@ -19,19 +19,14 @@ RUN cp "$(ls build/libs/*.jar | grep -v -- '-plain\.jar$' | head -1)" app.jar &&
     java -Djarmode=tools -jar app.jar extract --layers --launcher --destination extracted
 
 # --- Etapa de Ejecución ---
-FROM gcr.io/distroless/base-debian12:nonroot
-ENV JAVA_HOME=/opt/java
-ENV PATH="$JAVA_HOME/bin:$PATH"
+FROM gcr.io/distroless/java25-debian13:nonroot
 
-# Copia las capas extraídas del JAR
 COPY --from=build --chown=65532:65532 /app/extracted/dependencies/ ./
 COPY --from=build --chown=65532:65532 /app/extracted/spring-boot-loader/ ./
 COPY --from=build --chown=65532:65532 /app/extracted/snapshot-dependencies/ ./
 COPY --from=build --chown=65532:65532 /app/extracted/application/ ./
 
 USER nonroot
-# Limita el uso de memoria de la JVM al 75% de la memoria del contenedor
 ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=75.0 -XX:+ExitOnOutOfMemoryError"
 EXPOSE 8080
-
-ENTRYPOINT ["java", "org.springframework.boot.loader.launch.JarLauncher"]
+ENTRYPOINT ["/usr/bin/java", "org.springframework.boot.loader.launch.JarLauncher"]

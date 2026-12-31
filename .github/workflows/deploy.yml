@@ -57,6 +57,6 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           script: |
-            cd /ruta/a/tu/proyecto  # Directorio donde está tu docker-compose.yml
+            cd /opt/geopetrolitixai
             docker compose pull geopetrolitixai-website
             docker compose up -d geopetrolitixai-website
